@@ -1,16 +1,16 @@
 [
     {
         "university": "Semarang State Polytechnic ",
-		"logo": "images/ntust-logo.png",
-        "major": "",
+		"logo": "images/polines-Logo.jpeg",
+        "major": "Electronics Engineering Technology",
         "year": "2023 - 2027",
-        "description": "GPA 3.22 of 4.; Belong to Biomedical and Embedded System (BEST) Laboratory under supervision of Prof. Lin Yuan-Hsiang (Taiwan Chief of Electronic); Lead with 1 IEEE conference paper and 1 prestigious regional symposium paper"
+        "description": "GPA 3.22 of 4.; Focusing on Electronics Engineering Technology, industrial automation, IoT, and embedded systems."
     },
     {
         "university": "Christian Vocational High School 5 Klaten",
-		"logo": "images/undip-logo.png",
+		"logo": "images/smk krisma-logo.jpeg",
         "major": "Electronics Engineering",
-        "year": "2020 - 20",
-        "description": ""
+        "year": "2020 - 2023",
+        "description": "Graduated with a major in Electronics Engineering, learning the fundamentals of electrical circuits and microcontrollers."
     }
 ]

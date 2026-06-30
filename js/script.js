@@ -51,7 +51,7 @@ function renderProfile(data) {
                 <div class="skill-icon"><i class="${skill.icon}"></i></div>
                 <div>
                     <div class="skill-name">${skill.name}</div>
-                    ${skill.level ? `<div class="skill-level"><div class="skill-level-bar" style="width: ${skill.level}%"></div></div>` : ''}
+                    ${skill.level ? `<div class="skill-level"><div class="skill-level-bar" style="width: ${skill.level}%"></div></div><div class="skill-percentage">${skill.level}%</div>` : ''}
                 </div>
             `;
             skillsGrid.appendChild(skillItem);
@@ -141,9 +141,10 @@ function renderProjects(data) {
 }
 
 // Initialize the page
-document.addEventListener('DOMContentLoaded', loadData);
-
 document.addEventListener('DOMContentLoaded', function() {
+    // Load data first
+    loadData();
+    
     // Highlight active section
     const sections = document.querySelectorAll('.section');
     const navLinks = document.querySelectorAll('.sidebar-nav a');
